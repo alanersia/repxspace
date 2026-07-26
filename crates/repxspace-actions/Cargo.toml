@@ -1,0 +1,14 @@
+[package]
+name = "repxspace-actions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+repxspace-command = { path = "../repxspace-command" }
+repxspace-editor = { path = "../repxspace-editor" }
+repxspace-sync = { path = "../repxspace-sync" }
+
+[lints]
+workspace = true
+

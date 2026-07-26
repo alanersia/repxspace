@@ -1,0 +1,15 @@
+[package]
+name = "repxspace-branch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+git2.workspace = true
+repxspace-core = { path = "../repxspace-core" }
+thiserror.workspace = true
+
+[lints]
+workspace = true
+

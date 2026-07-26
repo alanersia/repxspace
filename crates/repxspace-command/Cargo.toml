@@ -1,0 +1,17 @@
+[package]
+name = "repxspace-command"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+repxspace-core = { path = "../repxspace-core" }
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

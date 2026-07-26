@@ -1,0 +1,12 @@
+[package]
+name = "repxspace-workspace"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+repxspace-core = { path = "../repxspace-core" }
+
+[lints]
+workspace = true
+

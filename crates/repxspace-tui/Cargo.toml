@@ -1,0 +1,16 @@
+[package]
+name = "repxspace-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crossterm.workspace = true
+ratatui.workspace = true
+repxspace-core = { path = "../repxspace-core" }
+repxspace-workspace = { path = "../repxspace-workspace" }
+thiserror.workspace = true
+
+[lints]
+workspace = true
+

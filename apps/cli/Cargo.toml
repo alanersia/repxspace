@@ -1,0 +1,38 @@
+[package]
+name = "repxspace"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "repxspace"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+clap_complete.workspace = true
+csv.workspace = true
+git2.workspace = true
+repxspace-actions = { path = "../../crates/repxspace-actions" }
+repxspace-audit = { path = "../../crates/repxspace-audit" }
+repxspace-branch = { path = "../../crates/repxspace-branch" }
+repxspace-cache = { path = "../../crates/repxspace-cache" }
+repxspace-command = { path = "../../crates/repxspace-command" }
+repxspace-config = { path = "../../crates/repxspace-config" }
+repxspace-core = { path = "../../crates/repxspace-core" }
+repxspace-discovery = { path = "../../crates/repxspace-discovery" }
+repxspace-editor = { path = "../../crates/repxspace-editor" }
+repxspace-status = { path = "../../crates/repxspace-status" }
+repxspace-sync = { path = "../../crates/repxspace-sync" }
+repxspace-tui = { path = "../../crates/repxspace-tui" }
+repxspace-workspace = { path = "../../crates/repxspace-workspace" }
+serde_json.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+toml.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true

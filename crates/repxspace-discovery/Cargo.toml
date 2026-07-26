@@ -1,0 +1,20 @@
+[package]
+name = "repxspace-discovery"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+globset.workspace = true
+ignore.workspace = true
+repxspace-config = { path = "../repxspace-config" }
+repxspace-core = { path = "../repxspace-core" }
+thiserror.workspace = true
+tokio-util.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

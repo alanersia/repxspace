@@ -1,0 +1,18 @@
+[package]
+name = "repxspace-sync"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+repxspace-command = { path = "../repxspace-command" }
+repxspace-core = { path = "../repxspace-core" }
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+uuid.workspace = true
